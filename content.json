@@ -18,11 +18,12 @@
     ],
     "tools": [
       "Remotion",
+      "Premiere Pro",
       "Fish Audio",
       "Claude（Claude Code）",
       "FFmpeg"
     ],
-    "toolsNote": "編集は Remotion（コードで動画を組む道具）で行います。Premiere Pro・Filmora などの編集ソフトのデータでの納品はしていません。",
+    "toolsNote": "編集は主に Remotion（コードで動画を組む道具）で行います。Premiere Pro も必要に応じて対応可能です。",
     "career": [
       "2026年7月 – | YouTube（個人） | 解説動画 18 本の企画・台本・ナレーション・編集（恐竜・古生物 15 本、AI 制作の裏側 3 本）"
     ],
