@@ -17,13 +17,14 @@
       "概要欄・章立ての作成"
     ],
     "tools": [
+      "AKARI Video",
       "Remotion",
       "Premiere Pro",
       "Fish Audio",
       "Claude（Claude Code）",
       "FFmpeg"
     ],
-    "toolsNote": "編集は主に Remotion（コードで動画を組む道具）で行います。Premiere Pro も必要に応じて対応可能です。",
+    "toolsNote": "編集は AKARI Video と Remotion（どちらも AI やコードで動画を組む道具）を使い分けます。Premiere Pro も必要に応じて対応可能です。",
     "career": [
       "2026年7月 – | YouTube（個人） | 解説動画 18 本の企画・台本・ナレーション・編集（恐竜・古生物 15 本、AI 制作の裏側 3 本）"
     ],
@@ -95,6 +96,34 @@
       ]
     },
     {
+      "id": "dandori-short",
+      "title": "朝イチ5分で、1日が回り出す段取り術（縦型ショート）",
+      "category": "short",
+      "categoryLabel": "ショート動画",
+      "format": "ショート動画（縦 9:16）",
+      "year": "2026",
+      "tools": "AKARI Video・Remotion・Fish Audio・Claude",
+      "role": "企画・台本・キャラクターの掛け合い・文字とアイコンの動き・効果音・編集",
+      "summary": "20代会社員向けに、朝の5分でできる段取りのコツを3つ、30秒で見せる縦型ショートです。文字とアイコンの動きに、2人のキャラクターの掛け合いを重ねています。",
+      "points": [
+        "冒頭の 1 枚で「朝イチ5分」「段取り術」と ①書く ②丸 ③一手 を並べ、何が分かる動画かを一目で伝える",
+        "「見積もりを送る」「日報を書く」など、会社員の毎日のタスクを例に出して自分ごととして見てもらう",
+        "要点はふきだしの一言（「頭の中を、紙に出す」など）にまとめ、画面の文字を読み切れる量におさえる"
+      ],
+      "images": [],
+      "videos": [
+        {
+          "label": "",
+          "poster": "img/works/dandori.jpg",
+          "duration": "0:30",
+          "ratio": "9:16",
+          "youtube": "5F2_0qjHQis",
+          "link": "https://youtube.com/shorts/5F2_0qjHQis",
+          "linkLabel": "YouTube で見る"
+        }
+      ]
+    },
+    {
       "id": "method",
       "title": "作り方 ― AI に任せる所と、自分で決める所",
       "category": "method",
@@ -103,7 +132,7 @@
       "year": "2026",
       "tools": "Claude（Claude Code）・Remotion・Fish Audio・whisper",
       "role": "進め方の設計",
-      "summary": "上の 2 本の作り方です。AI（Claude）に手順・点検・やり直しの決まり（ハーネス）をはめて動かし、決める所は選択式のチェック表で自分が決めます。",
+      "summary": "上の動画の作り方です。AI（Claude）に手順・点検・やり直しの決まり（ハーネス）をはめて動かし、決める所は選択式のチェック表で自分が決めます。",
       "points": [
         "事実の確認と、読み上げの読み間違いの確認は、全部の台詞で行う",
         "図や編集の見た目は、コマの一覧を作って点検してから書き出す"
